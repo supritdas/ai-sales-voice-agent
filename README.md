@@ -31,6 +31,4 @@ python -m app.scripts.purge      # delete data older than RETENTION_DAYS
 pytest -q                        # unit tests (no API key needed)
 ```
 
-## Documentation
-- `docs/ARCHITECTURE.md`: design, security, scaling, deployment, commercial feasibility
-- `docs/DEMO_SCRIPT.md`: interview demo walkthrough
+
