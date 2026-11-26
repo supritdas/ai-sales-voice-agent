@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+python-multipart
+faster-whisper
+av<19
+groq
+chromadb
+sentence-transformers
+pytest

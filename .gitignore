@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Data / models
+backend/chroma_db/
+backend/recordings/
+.DS_Store
